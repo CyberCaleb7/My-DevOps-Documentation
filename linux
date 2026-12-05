@@ -1,0 +1,26 @@
+It feels great to be in the tech space! 
+I chose DevOps for my tech journey @Aledoy Academy, late November,2026. Although, I've experienced some other areas in the field of computer science, like cybersecurity, email marketing, graphic design, web development. 
+
+I got to understand what DevOps Engineering is, the terminologies. I set up my terminal, installing and running tools, downloaded softwares on my server.
+
+I moved right into Linux, my instructor explained a few linux commands. I got to work them out personally and see how interesting it is to do quite a few things through the server rather than my main system.
+
+These are a few linux commands I've practiced well enough:
+
+cd- change directory/ folder
+pwd- know where i'm presently working from/ confirm my location
+mv- move files from one location to another
+ls- list a file
+mkdir- Create a folder
+touch- create a file
+vim- go into a file
+/- root directory
+grep- find a text in a textfile
+cat- read a content of a file
+sed- modifies/ edit a file
+>- overwrite the output of anything to another file
+>>- adding/ appending an output of anything to another file
+2>- overwrite an error
+2>>- adding/ appending an output of an error to another file
+rm- remove
+cp- copy
